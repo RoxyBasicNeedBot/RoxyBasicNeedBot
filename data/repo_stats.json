@@ -90,6 +90,15 @@
     "updated_at": "2026-08-02T17:03:32Z"
   },
   {
+    "name": "Krypton-Player",
+    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
+    "stars": 15,
+    "forks": 8,
+    "language": "Kotlin",
+    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
+    "updated_at": "2026-12-06T12:39:33Z"
+  },
+  {
     "name": "ROXY-VIDEO-PLAYER-VLC-PLAYER",
     "description": "",
     "stars": 15,
@@ -97,15 +106,6 @@
     "language": "Python",
     "html_url": "https://github.com/RoxyBasicNeedBot/ROXY-VIDEO-PLAYER-VLC-PLAYER",
     "updated_at": "2026-08-02T17:03:40Z"
-  },
-  {
-    "name": "Krypton-Player",
-    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
-    "stars": 14,
-    "forks": 8,
-    "language": "Kotlin",
-    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
-    "updated_at": "2026-12-04T12:55:40Z"
   },
   {
     "name": "Vivx",

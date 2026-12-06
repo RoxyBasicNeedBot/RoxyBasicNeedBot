@@ -1875,18 +1875,18 @@
     <animate attributeName="y" from="-14" to="254" dur="3.9s" begin="0.36s" repeatCount="indefinite" />
   </text>
   <text x="541" y="36" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#06b6d4" font-weight="bold" xml:space="preserve">
+    <tspan x="541" dy="14">K</tspan>
     <tspan x="541" dy="14">R</tspan>
-    <tspan x="541" dy="14">O</tspan>
-    <tspan x="541" dy="14">X</tspan>
     <tspan x="541" dy="14">Y</tspan>
-    <tspan x="541" dy="14">-</tspan>
-    <tspan x="541" dy="14">V</tspan>
-    <tspan x="541" dy="14">I</tspan>
-    <tspan x="541" dy="14">D</tspan>
-    <tspan x="541" dy="14">E</tspan>
+    <tspan x="541" dy="14">P</tspan>
+    <tspan x="541" dy="14">T</tspan>
     <tspan x="541" dy="14">O</tspan>
+    <tspan x="541" dy="14">N</tspan>
     <tspan x="541" dy="14">-</tspan>
     <tspan x="541" dy="14">P</tspan>
+    <tspan x="541" dy="14">L</tspan>
+    <tspan x="541" dy="14">A</tspan>
+    <tspan x="541" dy="14">Y</tspan>
   </text>
   <text x="551" y="0" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#241042" dominant-baseline="hanging" xml:space="preserve">
     <tspan x="551" dy="14">0</tspan>
@@ -2081,18 +2081,18 @@
     <animate attributeName="y" from="-14" to="254" dur="3.11s" begin="1.16s" repeatCount="indefinite" />
   </text>
   <text x="601" y="36" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#06b6d4" font-weight="bold" xml:space="preserve">
-    <tspan x="601" dy="14">K</tspan>
     <tspan x="601" dy="14">R</tspan>
-    <tspan x="601" dy="14">Y</tspan>
-    <tspan x="601" dy="14">P</tspan>
-    <tspan x="601" dy="14">T</tspan>
     <tspan x="601" dy="14">O</tspan>
-    <tspan x="601" dy="14">N</tspan>
+    <tspan x="601" dy="14">X</tspan>
+    <tspan x="601" dy="14">Y</tspan>
+    <tspan x="601" dy="14">-</tspan>
+    <tspan x="601" dy="14">V</tspan>
+    <tspan x="601" dy="14">I</tspan>
+    <tspan x="601" dy="14">D</tspan>
+    <tspan x="601" dy="14">E</tspan>
+    <tspan x="601" dy="14">O</tspan>
     <tspan x="601" dy="14">-</tspan>
     <tspan x="601" dy="14">P</tspan>
-    <tspan x="601" dy="14">L</tspan>
-    <tspan x="601" dy="14">A</tspan>
-    <tspan x="601" dy="14">Y</tspan>
   </text>
   <text x="611" y="0" font-family="SFMono-Regular, Consolas, 'Liberation Mono', Menlo, monospace" font-size="12" fill="#241042" dominant-baseline="hanging" xml:space="preserve">
     <tspan x="611" dy="14">0</tspan>
