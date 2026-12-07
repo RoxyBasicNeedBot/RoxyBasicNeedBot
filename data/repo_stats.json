@@ -57,7 +57,7 @@
     "name": "PDF-TOOL-BOT",
     "description": "\ud83c\udfaf All-in-one PDF assistant: \u2022 Convert images to PDF \u2022 Compress & optimize \u2022 Split, merge & extract \u2022 Add watermarks & stamps \u2022 Lock or unlock files \u2022 Search a vast book catalog  Drop a document or use a com",
     "stars": 21,
-    "forks": 11,
+    "forks": 12,
     "language": "Python",
     "html_url": "https://github.com/RoxyBasicNeedBot/PDF-TOOL-BOT",
     "updated_at": "2026-11-04T21:23:16Z"
