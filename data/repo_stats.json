@@ -81,6 +81,15 @@
     "updated_at": "2026-10-17T00:20:49Z"
   },
   {
+    "name": "Krypton-Player",
+    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
+    "stars": 17,
+    "forks": 10,
+    "language": "Kotlin",
+    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
+    "updated_at": "2026-12-12T00:38:22Z"
+  },
+  {
     "name": "Flare",
     "description": "\ud83d\udd25 Flare \u2014 Beautiful, expressive alerts & toasts for Android. Supports Jetpack Compose + View system, queue management, swipe-to-dismiss, action buttons & more.",
     "stars": 17,
@@ -88,15 +97,6 @@
     "language": "Kotlin",
     "html_url": "https://github.com/RoxyBasicNeedBot/Flare",
     "updated_at": "2026-08-02T17:03:32Z"
-  },
-  {
-    "name": "Krypton-Player",
-    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
-    "stars": 16,
-    "forks": 9,
-    "language": "Kotlin",
-    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
-    "updated_at": "2026-12-09T13:09:22Z"
   },
   {
     "name": "ROXY-VIDEO-PLAYER-VLC-PLAYER",
