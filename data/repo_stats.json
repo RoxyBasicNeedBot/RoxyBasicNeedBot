@@ -54,6 +54,15 @@
     "updated_at": "2026-08-02T17:03:39Z"
   },
   {
+    "name": "Krypton-Player",
+    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
+    "stars": 21,
+    "forks": 10,
+    "language": "Kotlin",
+    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
+    "updated_at": "2026-12-18T09:23:03Z"
+  },
+  {
     "name": "PDF-TOOL-BOT",
     "description": "\ud83c\udfaf All-in-one PDF assistant: \u2022 Convert images to PDF \u2022 Compress & optimize \u2022 Split, merge & extract \u2022 Add watermarks & stamps \u2022 Lock or unlock files \u2022 Search a vast book catalog  Drop a document or use a com",
     "stars": 21,
@@ -79,15 +88,6 @@
     "language": "Kotlin",
     "html_url": "https://github.com/RoxyBasicNeedBot/KDownloader",
     "updated_at": "2026-10-17T00:20:49Z"
-  },
-  {
-    "name": "Krypton-Player",
-    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
-    "stars": 17,
-    "forks": 10,
-    "language": "Kotlin",
-    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
-    "updated_at": "2026-12-15T18:51:34Z"
   },
   {
     "name": "Flare",

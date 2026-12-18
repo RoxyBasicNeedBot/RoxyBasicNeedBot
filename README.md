@@ -27,9 +27,9 @@
 
 | 📦 Repos | ⭐ Stars | 🍴 Forks | 🔥 Year Contribs | ⚡ Streak | 🏆 Best Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **15** | **301** | **141** | **389** | **13d** | **42d** |
+| **15** | **305** | **141** | **396** | **15d** | **42d** |
 
-<sub>Auto-synced from GitHub API · Dec 17, 2026 · 13:09 UTC</sub>
+<sub>Auto-synced from GitHub API · Dec 18, 2026 · 12:49 UTC</sub>
 
 </div>
 <!-- PROFILE:STATS:END -->
@@ -70,7 +70,7 @@
 
 | Repository | Stack | Focus | Stars |
 | :--- | :---: | :--- | :---: |
-| [**Krypton-Player**](https://github.com/RoxyBasicNeedBot/Krypton-Player) | `Kotlin` | Pure-black AMOLED cinema player (`libmpv`, `Media3`, `TDLib`) · Android, TV, Win, Linux | ⭐ 17 |
+| [**Krypton-Player**](https://github.com/RoxyBasicNeedBot/Krypton-Player) | `Kotlin` | Pure-black AMOLED cinema player (`libmpv`, `Media3`, `TDLib`) · Android, TV, Win, Linux | ⭐ 21 |
 | [**Mochy-Music**](https://github.com/RoxyBasicNeedBot/Mochy-Music) | `Kotlin` | Modern expressive Kotlin audio & music player | — |
 | [**KDownloader**](https://github.com/RoxyBasicNeedBot/KDownloader) | `Kotlin` | Parallel chunk downloader engine with Flow & WorkManager | ⭐ 20 |
 | [**Flare**](https://github.com/RoxyBasicNeedBot/Flare) | `Kotlin` | Expressive Material alerts & toast queues for Compose + Views | ⭐ 17 |
