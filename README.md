@@ -27,9 +27,9 @@
 
 | 📦 Repos | ⭐ Stars | 🍴 Forks | 🔥 Year Contribs | ⚡ Streak | 🏆 Best Streak |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **15** | **307** | **141** | **414** | **17d** | **42d** |
+| **15** | **308** | **141** | **428** | **19d** | **42d** |
 
-<sub>Auto-synced from GitHub API · Dec 21, 2026 · 15:27 UTC</sub>
+<sub>Auto-synced from GitHub API · Dec 22, 2026 · 14:05 UTC</sub>
 
 </div>
 <!-- PROFILE:STATS:END -->
@@ -81,7 +81,7 @@
 
 | Bot Repository | Stack | Capability | Stars |
 | :--- | :---: | :--- | :---: |
-| [**Telegram-Bot-List**](https://github.com/RoxyBasicNeedBot/Telegram-Bot-List) | `Python` | Curated index of RoxyBasicNeedBot production Telegram bots | ⭐ 44 |
+| [**Telegram-Bot-List**](https://github.com/RoxyBasicNeedBot/Telegram-Bot-List) | `Python` | Curated index of RoxyBasicNeedBot production Telegram bots | ⭐ 45 |
 | [**TXT-TO-VIDEO-LEECH-UPLOADER**](https://github.com/RoxyBasicNeedBot/TXT-TO-VIDEO-LEECH-UPLOADER) | `Python` | Text-to-video renderer & fast link leecher uploader | ⭐ 35 |
 | [**File-Rename-4GB-Bot-Auto-Rename-Bot**](https://github.com/RoxyBasicNeedBot/File-Rename-4GB-Bot-Auto-Rename-Bot) | `Python` | 4GB MTProto auto-renamer with custom thumbnails & metadata | ⭐ 27 |
 | [**Zip-Maker-Bot-Zip-Creater-Bot**](https://github.com/RoxyBasicNeedBot/Zip-Maker-Bot-Zip-Creater-Bot) | `Python` | Instant batch archive builder with password & cover options | ⭐ 26 |
