@@ -36,6 +36,15 @@
     "updated_at": "2026-11-22T06:11:53Z"
   },
   {
+    "name": "Krypton-Player",
+    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
+    "stars": 24,
+    "forks": 12,
+    "language": "Kotlin",
+    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
+    "updated_at": "2026-12-22T16:38:43Z"
+  },
+  {
     "name": "RoxyBasicNeedBot",
     "description": "",
     "stars": 24,
@@ -43,15 +52,6 @@
     "language": "Python",
     "html_url": "https://github.com/RoxyBasicNeedBot/RoxyBasicNeedBot",
     "updated_at": "2026-11-11T15:25:49Z"
-  },
-  {
-    "name": "Krypton-Player",
-    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
-    "stars": 23,
-    "forks": 10,
-    "language": "Kotlin",
-    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
-    "updated_at": "2026-12-20T14:20:54Z"
   },
   {
     "name": "Telegram-ID-User-Info-Quick-ID-Bot",
