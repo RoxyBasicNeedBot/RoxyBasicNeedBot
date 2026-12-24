@@ -27,6 +27,15 @@
     "updated_at": "2026-11-14T08:00:32Z"
   },
   {
+    "name": "Krypton-Player",
+    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
+    "stars": 26,
+    "forks": 13,
+    "language": "Kotlin",
+    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
+    "updated_at": "2026-12-24T12:11:26Z"
+  },
+  {
     "name": "Zip-Maker-Bot-Zip-Creater-Bot",
     "description": "\ud83d\ude80 Zip Maker Bot  The ultimate tool to compress, organize, and secure your files. Upload documents, media, or folders and get a compiled .zip file instantly! Supports passwords, custom thumbnails, and renaming.",
     "stars": 26,
@@ -34,15 +43,6 @@
     "language": "Python",
     "html_url": "https://github.com/RoxyBasicNeedBot/Zip-Maker-Bot-Zip-Creater-Bot",
     "updated_at": "2026-11-22T06:11:53Z"
-  },
-  {
-    "name": "Krypton-Player",
-    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
-    "stars": 24,
-    "forks": 12,
-    "language": "Kotlin",
-    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
-    "updated_at": "2026-12-22T16:38:43Z"
   },
   {
     "name": "RoxyBasicNeedBot",
