@@ -18,6 +18,15 @@
     "updated_at": "2026-11-02T04:13:24Z"
   },
   {
+    "name": "Krypton-Player",
+    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
+    "stars": 30,
+    "forks": 17,
+    "language": "Swift",
+    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
+    "updated_at": "2026-12-26T17:20:40Z"
+  },
+  {
     "name": "File-Rename-4GB-Bot-Auto-Rename-Bot",
     "description": "\ud83e\udd16 Telegram bot to auto-rename files up to 4GB with custom patterns, thumbnail injection, metadata editing & multi-format support. Supports documents, videos & audio. Set rename rules once, bot handles the rest \u2014 built with Python, Pyrogram & MongoDB.",
     "stars": 27,
@@ -25,15 +34,6 @@
     "language": "Python",
     "html_url": "https://github.com/RoxyBasicNeedBot/File-Rename-4GB-Bot-Auto-Rename-Bot",
     "updated_at": "2026-11-14T08:00:32Z"
-  },
-  {
-    "name": "Krypton-Player",
-    "description": "An Android native video player \ud83c\udfac The Smoothest Telegram Video Player With Direct Streaming, Downloads and Liquid Glass UI for Android! ",
-    "stars": 26,
-    "forks": 13,
-    "language": "Swift",
-    "html_url": "https://github.com/RoxyBasicNeedBot/Krypton-Player",
-    "updated_at": "2026-12-25T06:06:19Z"
   },
   {
     "name": "Zip-Maker-Bot-Zip-Creater-Bot",
@@ -63,6 +63,15 @@
     "updated_at": "2026-08-02T17:03:39Z"
   },
   {
+    "name": "KDownloader",
+    "description": "\u26a1 KDownloader \u2014 A modern Kotlin-first download engine for Android. Parallel chunk downloading, Flow-based state, WorkManager persistence & Compose-ready UI components.",
+    "stars": 21,
+    "forks": 0,
+    "language": "Kotlin",
+    "html_url": "https://github.com/RoxyBasicNeedBot/KDownloader",
+    "updated_at": "2026-12-26T17:10:01Z"
+  },
+  {
     "name": "PDF-TOOL-BOT",
     "description": "\ud83c\udfaf All-in-one PDF assistant: \u2022 Convert images to PDF \u2022 Compress & optimize \u2022 Split, merge & extract \u2022 Add watermarks & stamps \u2022 Lock or unlock files \u2022 Search a vast book catalog  Drop a document or use a com",
     "stars": 21,
@@ -79,15 +88,6 @@
     "language": "Python",
     "html_url": "https://github.com/RoxyBasicNeedBot/qeqe",
     "updated_at": "2026-08-28T17:30:06Z"
-  },
-  {
-    "name": "KDownloader",
-    "description": "\u26a1 KDownloader \u2014 A modern Kotlin-first download engine for Android. Parallel chunk downloading, Flow-based state, WorkManager persistence & Compose-ready UI components.",
-    "stars": 20,
-    "forks": 0,
-    "language": "Kotlin",
-    "html_url": "https://github.com/RoxyBasicNeedBot/KDownloader",
-    "updated_at": "2026-10-17T00:20:49Z"
   },
   {
     "name": "Flare",
